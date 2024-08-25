@@ -1,3 +1,7 @@
+## 프로젝트 기능 및 개발 일정
+
+- [월별 개발 기록](https://github.com/dsadara/batch-estate-engine/wiki/Montly-Dev-Log-%F0%9F%8C%B1)
+
 ## 좌충우돌 서비스 개발기 🦧
 서비스를 개발하면서 생긴 문제점과 해결책을 정리하였습니다.
 
